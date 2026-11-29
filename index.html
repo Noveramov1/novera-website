@@ -2,335 +2,434 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NOVERA is an emerging international movement advancing justice, dignity, equality and freedom.">
-  <meta name="theme-color" content="#080808">
-  <title>NOVERA — A New Dawn</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NOVERA is an emerging international movement advancing justice, dignity, equality and freedom.">
+<meta name="theme-color" content="#080808">
+<title>NOVERA — A New Dawn</title>
 
-  <style>
-    :root {
-      --black: #080808;
-      --gold: #D6AD45;
-      --burgundy: #651D32;
-      --soft-gold: #E8D5A4;
-      --muted: #A9A49A;
-      --surface: #111111;
-    }
+<style>
+:root {
+  --black: #080808;
+  --gold: #D6AD45;
+  --burgundy: #651D32;
+  --soft-gold: #E8D5A4;
+  --muted: #A9A49A;
+  --surface: #111111;
+}
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; }
 
-    body {
-      background: var(--black);
-      color: #F3EFE6;
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.7;
-    }
+body {
+  background: var(--black);
+  color: #F3EFE6;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
 
-    a { color: inherit; text-decoration: none; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-    .container {
-      width: min(1120px, 90%);
-      margin: auto;
-    }
+.container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
 
-    header {
-      border-bottom: 1px solid #292318;
-      background: rgba(8,8,8,.96);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
+/* NAVIGATION */
 
-    nav {
-      min-height: 78px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
+header {
+  border-bottom: 1px solid #292318;
+  background: rgba(8,8,8,.97);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
 
-    .brand {
-      color: var(--gold);
-      font-size: 27px;
-      font-weight: bold;
-      letter-spacing: 5px;
-    }
+nav {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
 
-    .nav-links {
-      display: flex;
-      gap: 25px;
-      list-style: none;
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
+.brand {
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
 
-    .nav-links a:hover { color: var(--gold); }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  list-style: none;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
 
-    .menu-button {
-      display: none;
-      background: none;
-      color: var(--gold);
-      border: 1px solid var(--gold);
-      padding: 8px 12px;
-      cursor: pointer;
-    }
+.nav-links a {
+  transition: color .2s;
+}
 
-    .hero {
-      min-height: 620px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 85% 48%, #3a2b13 0%, transparent 35%),
-        var(--black);
-    }
+.nav-links a:hover {
+  color: var(--gold);
+}
 
-    .hero::after {
-      content: "N";
-      position: absolute;
-      right: 8%;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: clamp(250px, 42vw, 540px);
-      line-height: 1;
-      color: rgba(214,173,69,.055);
-      pointer-events: none;
-    }
+.menu-button {
+  display: none;
+  background: none;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 9px 14px;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
 
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 750px;
-      padding: 100px 0;
-    }
+/* HERO */
 
-    .eyebrow {
-      color: var(--gold);
-      font: 12px Arial, sans-serif;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-    }
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 85% 48%, #3a2b13 0%, transparent 35%),
+    var(--black);
+}
 
-    h1 {
-      font-size: clamp(48px, 8vw, 88px);
-      line-height: 1.08;
-      font-weight: normal;
-      margin: 24px 0;
-    }
+.hero::after {
+  content: "N";
+  position: absolute;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(250px, 42vw, 540px);
+  line-height: 1;
+  color: rgba(214,173,69,.055);
+  pointer-events: none;
+}
 
-    h1 span { color: var(--gold); }
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  padding: 100px 0;
+}
 
-    .hero-description {
-      color: #C8C2B7;
-      font: 17px/1.9 Arial, sans-serif;
-      max-width: 590px;
-    }
+.eyebrow {
+  color: var(--gold);
+  font: 12px Arial, sans-serif;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
 
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 34px;
-    }
+h1 {
+  font-size: clamp(48px, 8vw, 88px);
+  line-height: 1.08;
+  font-weight: normal;
+  margin: 24px 0;
+}
 
-    .button {
-      display: inline-block;
-      padding: 14px 23px;
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      font: bold 11px Arial, sans-serif;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      transition: .2s;
-    }
+h1 span { color: var(--gold); }
 
-    .button.primary {
-      background: var(--gold);
-      color: var(--black);
-    }
+.hero-description {
+  color: #C8C2B7;
+  font: 17px/1.9 Arial, sans-serif;
+  max-width: 590px;
+}
 
-    .button:hover {
-      background: var(--burgundy);
-      border-color: var(--burgundy);
-      color: white;
-    }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 34px;
+}
 
-    section { padding: 90px 0; }
+.button {
+  display: inline-block;
+  padding: 14px 23px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font: bold 11px Arial, sans-serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: .2s;
+}
 
-    .section-label {
-      color: var(--gold);
-      font: 11px Arial, sans-serif;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-    }
+.button.primary {
+  background: var(--gold);
+  color: var(--black);
+}
 
-    h2 {
-      font-size: clamp(32px, 5vw, 48px);
-      line-height: 1.2;
-      font-weight: normal;
-      margin: 15px 0 22px;
-    }
+.button:hover {
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+  color: white;
+}
 
-    .intro {
-      max-width: 750px;
-      color: var(--muted);
-      font: 16px/1.9 Arial, sans-serif;
-    }
+/* GENERAL SECTIONS */
 
-    .about { background: var(--surface); }
+section { padding: 90px 0; }
 
-    .principles {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1px;
-      margin-top: 42px;
-      background: #302817;
-      border: 1px solid #302817;
-    }
+.section-label {
+  color: var(--gold);
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
 
-    .principle {
-      background: var(--surface);
-      padding: 26px 18px;
-    }
+h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  font-weight: normal;
+  margin: 15px 0 22px;
+}
 
-    .principle .number {
-      color: var(--gold);
-      font: 12px Arial, sans-serif;
-      letter-spacing: 2px;
-    }
+.intro {
+  max-width: 750px;
+  color: var(--muted);
+  font: 16px/1.9 Arial, sans-serif;
+}
 
-    .principle h3 {
-      font-size: 19px;
-      font-weight: normal;
-      margin-top: 12px;
-    }
+.about { background: var(--surface); }
 
-    .work-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      margin-top: 40px;
-    }
+/* PRINCIPLES */
 
-    .work-card {
-      background: var(--surface);
-      border-left: 3px solid var(--gold);
-      padding: 30px;
-    }
+.principles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin-top: 42px;
+  background: #302817;
+  border: 1px solid #302817;
+}
 
-    .work-card:nth-child(even) {
-      border-left-color: var(--burgundy);
-    }
+.principle {
+  background: var(--surface);
+  padding: 26px 18px;
+}
 
-    .work-card h3 {
-      color: var(--soft-gold);
-      font-size: 22px;
-      font-weight: normal;
-      margin-bottom: 10px;
-    }
+.principle .number {
+  color: var(--gold);
+  font: 12px Arial, sans-serif;
+  letter-spacing: 2px;
+}
 
-    .work-card p {
-      color: var(--muted);
-      font: 14px/1.8 Arial, sans-serif;
-    }
+.principle h3 {
+  font-size: 19px;
+  font-weight: normal;
+  margin-top: 12px;
+}
 
-    .invitation {
-      background: linear-gradient(110deg, #17130C, var(--black));
-      border-top: 1px solid #3D3018;
-      border-bottom: 1px solid #3D3018;
-      text-align: center;
-    }
+/* WORK */
 
-    .invitation .intro {
-      margin: auto;
-    }
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
 
-    .invitation .actions {
-      justify-content: center;
-    }
+.work-card {
+  background: var(--surface);
+  border-left: 3px solid var(--gold);
+  padding: 30px;
+}
 
-    footer {
-      padding: 48px 0;
-      border-top: 1px solid #302817;
-    }
+.work-card:nth-child(even) {
+  border-left-color: var(--burgundy);
+}
 
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
+.work-card h3 {
+  color: var(--soft-gold);
+  font-size: 22px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
 
-    .footer-note {
-      color: var(--muted);
-      font: 12px/1.8 Arial, sans-serif;
-    }
+.work-card p {
+  color: var(--muted);
+  font: 14px/1.8 Arial, sans-serif;
+}
 
-    .footer-brand {
-      color: var(--gold);
-      font-size: 25px;
-      letter-spacing: 4px;
-    }
+/* PAGE LINKS */
 
-    .disclaimer {
-      margin-top: 28px;
-      color: #777168;
-      font: 11px/1.8 Arial, sans-serif;
-      max-width: 800px;
-    }
+.page-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 35px;
+}
 
-    @media (max-width: 760px) {
-      .menu-button { display: block; }
+.page-link {
+  display: block;
+  padding: 23px;
+  background: var(--surface);
+  border: 1px solid #393126;
+  border-top: 2px solid var(--gold);
+  transition: .2s;
+}
 
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 78px;
-        left: 0;
-        right: 0;
-        background: var(--black);
-        padding: 25px 5%;
-        flex-direction: column;
-      }
+.page-link:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
 
-      .nav-links.open { display: flex; }
+.page-link h3 {
+  color: var(--gold);
+  font-size: 18px;
+  font-weight: normal;
+}
 
-      .principles { grid-template-columns: repeat(2, 1fr); }
-      .work-grid { grid-template-columns: 1fr; }
-      .hero { min-height: 550px; }
-    }
-  </style>
+.page-link p {
+  color: var(--muted);
+  font: 13px/1.7 Arial, sans-serif;
+  margin-top: 8px;
+}
+
+/* INVITATION */
+
+.invitation {
+  background: linear-gradient(110deg, #17130C, var(--black));
+  border-top: 1px solid #3D3018;
+  border-bottom: 1px solid #3D3018;
+  text-align: center;
+}
+
+.invitation .intro {
+  margin: auto;
+}
+
+.invitation .actions {
+  justify-content: center;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 48px 0;
+  border-top: 1px solid #302817;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-note {
+  color: var(--muted);
+  font: 12px/1.8 Arial, sans-serif;
+}
+
+.footer-brand {
+  color: var(--gold);
+  font-size: 25px;
+  letter-spacing: 4px;
+}
+
+.disclaimer {
+  margin-top: 28px;
+  color: #777168;
+  font: 11px/1.8 Arial, sans-serif;
+  max-width: 800px;
+}
+
+/* MOBILE */
+
+@media (max-width: 950px) {
+  .nav-links {
+    gap: 12px;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 760px) {
+  .menu-button { display: block; }
+
+  nav {
+    position: relative;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 82px;
+    left: -5.55%;
+    right: -5.55%;
+    background: var(--black);
+    padding: 25px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 1px solid #393126;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-grid { grid-template-columns: 1fr; }
+
+  .page-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero { min-height: 550px; }
+}
+
+@media (max-width: 420px) {
+  .page-links { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 
 <body>
 
 <header>
   <nav class="container">
-    <a class="brand" href="#home">NOVERA</a>
 
-    <button class="menu-button" id="menuButton"
-      aria-label="Toggle navigation" aria-expanded="false">
+    <a class="brand" href="index.html">NOVERA</a>
+
+    <button class="menu-button"
+      id="menuButton"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
       MENU
     </button>
 
     <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#work">Our work</a></li>
-      <li><a href="#principles">Principles</a></li>
-      <li><a href="#join">Get involved</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="work.html">Our Work</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="campaigns.html">Campaigns</a></li>
+      <li><a href="founding-network.html">Join Us</a></li>
+      <li><a href="partnerships.html">Partnerships</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
+
   </nav>
 </header>
 
@@ -338,6 +437,7 @@
 
   <section class="hero" id="home">
     <div class="container hero-content">
+
       <p class="eyebrow">Justice · Dignity · Equality</p>
 
       <h1>
@@ -346,90 +446,118 @@
       </h1>
 
       <p class="hero-description">
-        NOVERA is an emerging international movement working towards
-        a world where every person can live with freedom, dignity,
-        safety and opportunity.
+        NOVERA is an emerging international movement
+        working towards a world where every person can
+        live with freedom, dignity, safety and opportunity.
       </p>
 
       <div class="actions">
-        <a href="#about" class="button primary">Discover NOVERA</a>
-        <a href="#join" class="button">Get involved</a>
+        <a href="about.html" class="button primary">
+          Discover NOVERA
+        </a>
+
+        <a href="founding-network.html" class="button">
+          Get involved
+        </a>
       </div>
+
     </div>
   </section>
 
   <section class="about" id="about">
     <div class="container">
+
       <p class="section-label">Who we are</p>
+
       <h2>A movement for a different future.</h2>
 
       <p class="intro">
-        NOVERA exists to advance women's rights and address injustice
-        wherever it occurs. We believe freedom, safety, autonomy,
-        dignity and equal opportunity should not depend on someone's
-        gender, identity, background or circumstances.
+        NOVERA exists to advance women's rights and address
+        injustice wherever it occurs. We believe freedom,
+        safety, autonomy, dignity and equal opportunity
+        should not depend on someone's gender, identity,
+        background or circumstances.
 
-        We aim to work alongside communities, existing movements,
-        professionals and institutions to turn principles into
-        meaningful action.
+        We aim to work alongside communities, existing
+        movements, professionals and institutions to turn
+        principles into meaningful action.
       </p>
+
+      <div class="actions">
+        <a href="about.html" class="button">Read our story</a>
+      </div>
+
     </div>
   </section>
 
   <section id="principles">
     <div class="container">
+
       <p class="section-label">Our foundation</p>
+
       <h2>Seven founding principles.</h2>
 
       <p class="intro">
-        These principles guide the purpose, decisions and direction
-        of NOVERA.
+        These principles guide the purpose, decisions
+        and direction of NOVERA.
       </p>
 
       <div class="principles">
+
         <article class="principle">
           <span class="number">01</span>
           <h3>Justice</h3>
         </article>
+
         <article class="principle">
           <span class="number">02</span>
           <h3>Autonomy</h3>
         </article>
+
         <article class="principle">
           <span class="number">03</span>
           <h3>Nonviolence</h3>
         </article>
+
         <article class="principle">
           <span class="number">04</span>
           <h3>Equality</h3>
         </article>
+
         <article class="principle">
           <span class="number">05</span>
           <h3>Dignity</h3>
         </article>
+
         <article class="principle">
           <span class="number">06</span>
           <h3>Opportunity</h3>
         </article>
+
         <article class="principle">
           <span class="number">07</span>
           <h3>Equity</h3>
         </article>
+
       </div>
     </div>
   </section>
 
   <section class="about" id="work">
     <div class="container">
+
       <p class="section-label">Our direction</p>
+
       <h2>Where we want to make a difference.</h2>
 
       <div class="work-grid">
+
         <article class="work-card">
           <h3>Legal accountability</h3>
           <p>
-            Promoting awareness of rights, examining legal barriers
-            and supporting efforts towards fairer laws and systems.
+            Promoting awareness of rights, examining legal
+            barriers and supporting efforts towards fairer
+            laws and systems.
           </p>
         </article>
 
@@ -444,39 +572,108 @@
         <article class="work-card">
           <h3>Research and awareness</h3>
           <p>
-            Exploring social issues, sharing reliable information
-            and making overlooked experiences visible.
+            Exploring social issues, sharing reliable
+            information and making overlooked experiences
+            visible.
           </p>
         </article>
 
         <article class="work-card">
           <h3>Protection and collaboration</h3>
           <p>
-            Building relationships with qualified organisations
-            and professionals working to address injustice.
+            Building relationships with qualified
+            organisations and professionals working
+            to address injustice.
           </p>
         </article>
+
+      </div>
+
+      <div class="actions">
+        <a href="work.html" class="button">Explore our work</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <p class="section-label">Explore NOVERA</p>
+
+      <h2>Discover every part of the movement.</h2>
+
+      <p class="intro">
+        Learn about our purpose, research priorities,
+        campaigns and the people and organisations
+        we hope to work with.
+      </p>
+
+      <div class="page-links">
+
+        <a href="about.html" class="page-link">
+          <h3>About NOVERA</h3>
+          <p>Our identity, vision, mission and principles.</p>
+        </a>
+
+        <a href="work.html" class="page-link">
+          <h3>Our Work</h3>
+          <p>Our areas of focus and intended initiatives.</p>
+        </a>
+
+        <a href="research.html" class="page-link">
+          <h3>Research</h3>
+          <p>Evidence, knowledge and policy exploration.</p>
+        </a>
+
+        <a href="campaigns.html" class="page-link">
+          <h3>Campaigns</h3>
+          <p>Public initiatives and calls for action.</p>
+        </a>
+
+        <a href="founding-network.html" class="page-link">
+          <h3>Founding Network</h3>
+          <p>People interested in helping build NOVERA.</p>
+        </a>
+
+        <a href="partnerships.html" class="page-link">
+          <h3>Partnerships</h3>
+          <p>Collaboration with organisations and institutions.</p>
+        </a>
+
+        <a href="contact.html" class="page-link">
+          <h3>Contact</h3>
+          <p>Official communication and enquiries.</p>
+        </a>
+
       </div>
     </div>
   </section>
 
   <section class="invitation" id="join">
     <div class="container">
+
       <p class="section-label">The beginning</p>
+
       <h2>Change requires more than one voice.</h2>
 
       <p class="intro">
-        We welcome interest from researchers, lawyers, educators,
-        journalists, developers, creatives, organisations and
-        people who want to contribute their skills.
+        We welcome interest from researchers, lawyers,
+        educators, journalists, developers, creatives,
+        organisations and people who want to contribute
+        their skills.
       </p>
 
       <div class="actions">
-        <a class="button primary"
-          href="mailto:contact.novera@gmail.com?subject=NOVERA%20Enquiry">
-          Contact NOVERA
+        <a class="button primary" href="founding-network.html">
+          Join the Founding Network
+        </a>
+
+        <a class="button" href="partnerships.html">
+          Explore Partnerships
         </a>
       </div>
+
     </div>
   </section>
 
@@ -484,7 +681,9 @@
 
 <footer>
   <div class="container">
+
     <div class="footer-content">
+
       <div>
         <div class="footer-brand">NOVERA</div>
         <p class="footer-note">A new dawn. A more equal world.</p>
@@ -494,36 +693,39 @@
         JUSTICE · AUTONOMY · NONVIOLENCE<br>
         EQUALITY · DIGNITY · OPPORTUNITY · EQUITY
       </p>
+
     </div>
 
     <p class="disclaimer">
-      NOVERA is an emerging movement in development. Its programmes,
-      partnerships and organisational structures are being developed.
-      This website does not represent a legal-aid, emergency-response
+      NOVERA is an emerging movement in development.
+      Its programmes, partnerships and organisational
+      structures are being developed. This website does
+      not represent a legal-aid, emergency-response
       or protection service.
     </p>
 
     <p class="footer-note" style="margin-top:20px">
       © 2026 NOVERA. All rights reserved.
     </p>
+
   </div>
 </footer>
 
 <script>
-  const menuButton = document.getElementById("menuButton");
-  const navLinks = document.getElementById("navLinks");
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
 
-  menuButton.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", isOpen);
-  });
+menuButton.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", isOpen);
+});
 
-  navLinks.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      navLinks.classList.remove("open");
-      menuButton.setAttribute("aria-expanded", "false");
-    });
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
   });
+});
 </script>
 
 </body>
