@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campaigns | NOVERA</title>
+<style>
+:root {
+  --black: #080808;
+  --gold: #D6AD45;
+  --burgundy: #651D32;
+  --muted: #B8B2A8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--black);
+  color: #F5F0E6;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+header {
+  padding: 22px 8%;
+  border-bottom: 1px solid #29251D;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.logo {
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+nav a {
+  color: #F5F0E6;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 75px 24px;
+}
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.1;
+  margin: 18px 0;
+}
+h2 { color: var(--gold); }
+p { color: var(--muted); }
+.intro { max-width: 780px; margin-bottom: 45px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: #111;
+  border: 1px solid #393126;
+  border-top: 3px solid var(--gold);
+  padding: 25px;
+}
+.number { color: var(--burgundy); font-weight: bold; font-size: 28px; }
+.card h2 { font-size: 21px; }
+.status {
+  display: inline-block;
+  color: var(--gold);
+  border: 1px solid #665126;
+  padding: 4px 10px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+.notice {
+  margin-top: 50px;
+  padding: 25px;
+  background: #151014;
+  border-left: 4px solid var(--burgundy);
+}
+.notice strong { color: var(--gold); }
+footer {
+  border-top: 1px solid #29251D;
+  padding: 28px 8%;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { align-items: flex-start; }
+  nav a { margin: 0 12px 0 0; display: inline-block; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">NOVERA</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="work.html">Our Work</a>
+    <a href="research.html">Research</a>
+    <a href="campaigns.html">Campaigns</a>
+  </nav>
+</header>
+
+<main>
+  <span class="eyebrow">FROM AWARENESS TO ACTION</span>
+
+  <h1>Change should be <span style="color:#D6AD45">visible.</span></h1>
+
+  <p class="intro">
+    Campaigns are a way to bring attention to important
+    issues, educate communities, encourage responsible
+    participation and advocate for meaningful change.
+    NOVERA intends to develop initiatives grounded in
+    evidence, dignity and collaboration.
+  </p>
+
+  <h2>Our Campaign Priorities</h2>
+
+  <div class="grid">
+
+    <section class="card">
+      <div class="number">01</div>
+      <h2>Equality Without Exception</h2>
+      <p>
+        Promoting equal rights, opportunities, representation
+        and dignity for women and girls across communities.
+      </p>
+      <span class="status">PROPOSED INITIATIVE</span>
+    </section>
+
+    <section class="card">
+      <div class="number">02</div>
+      <h2>Teach Respect Early</h2>
+      <p>
+        Encouraging age-appropriate education about consent,
+        boundaries, respect, nonviolence and equality for
+        children of every gender.
+      </p>
+      <span class="status">PROPOSED INITIATIVE</span>
+    </section>
+
+    <section class="card">
+      <div class="number">03</div>
+      <h2>Justice and Accountability</h2>
+      <p>
+        Raising awareness about legal rights, institutional
+        responsibilities and the importance of fair
+        and accountable systems.
+      </p>
+      <span class="status">PROPOSED INITIATIVE</span>
+    </section>
+
+    <section class="card">
+      <div class="number">04</div>
+      <h2>Every Voice Matters</h2>
+      <p>
+        Encouraging respectful conversations about people
+        affected by discrimination and injustice, including
+        men, boys and transgender people.
+      </p>
+      <span class="status">PROPOSED INITIATIVE</span>
+    </section>
+
+    <section class="card">
+      <div class="number">05</div>
+      <h2>Know Your Rights</h2>
+      <p>
+        Making reliable, accessible information about
+        rights, protections and available professional
+        support easier to understand.
+      </p>
+      <span class="status">PROPOSED INITIATIVE</span>
+    </section>
+
+    <section class="card">
+      <div class="number">06</div>
+      <h2>Global Collaboration</h2>
+      <p>
+        Bringing organisations, professionals, educators
+        and communities together around shared goals.
+      </p>
+      <span class="status">PROPOSED INITIATIVE</span>
+    </section>
+
+  </div>
+
+  <div class="notice">
+    <strong>Our standard for every campaign</strong>
+    <p>
+      A clear objective, credible evidence, responsible
+      messaging, community consultation, safeguarding
+      and measurable outcomes. We will not claim a campaign
+      has launched until it genuinely has.
+    </p>
+  </div>
+</main>
+
+<footer>
+  NOVERA · Justice · Autonomy · Nonviolence · Equality ·
+  Dignity · Opportunity · Equity
+</footer>
+
+</body>
+</html>
