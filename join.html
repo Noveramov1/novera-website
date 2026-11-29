@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="NOVERA: justice, dignity and equality."><title>Discover Your NOVERA Identity | NOVERA</title><link rel="stylesheet" href="styles.css"></head><body>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="index.html">NOVERA</a>
+<button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">MENU</button>
+<nav class="nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="work.html">Our Work</a>
+<a href="research.html">Research</a><a href="campaigns.html">Campaigns</a>
+<a href="dashboard.html">Dashboard</a><a href="media.html">Media</a>
+<a href="join.html">Join</a><a href="partnerships.html">Partners</a>
+<a href="support.html">Support</a><a href="contact.html">Contact</a>
+</nav></div></header>
+
+<main class="section"><div class="container"><p class="kicker">Everyone has something to contribute</p><h1>Discover your NOVERA identity.</h1><p class="lead">Reflect on why the cause matters to you, what skills you can offer and what you hope to learn. This is currently a local, non-submitting prototype: it does not send or store your answers.</p>
+<div class="notice">Do not enter legal names, addresses, school details, private contact information or personal accounts of harm. This demo does not create a real membership or contributor account.</div>
+<form id="identityForm">
+<label for="displayName">Chosen display name (optional)</label><input id="displayName" maxlength="40" placeholder="What would you like us to call you?">
+<label for="motivation">What brought you to NOVERA?</label><textarea id="motivation" maxlength="600" placeholder="Tell us what interests you about the cause. Please avoid sensitive personal details."></textarea>
+<label for="change">What change would you most like to see?</label><textarea id="change" maxlength="500" placeholder="Describe the change you hope to contribute towards."></textarea>
+<fieldset><legend>Which areas matter most to you?</legend><div class="checks">
+<label><input type="checkbox" name="interest" value="Women's rights and equality"> Women's rights and equality</label>
+<label><input type="checkbox" name="interest" value="Children's rights"> Children's rights</label>
+<label><input type="checkbox" name="interest" value="Legal accountability"> Legal accountability</label>
+<label><input type="checkbox" name="interest" value="Education"> Education</label>
+<label><input type="checkbox" name="interest" value="Research"> Research</label>
+<label><input type="checkbox" name="interest" value="Technology"> Technology</label>
+<label><input type="checkbox" name="interest" value="Media and storytelling"> Media and storytelling</label>
+<label><input type="checkbox" name="interest" value="Community development"> Community development</label>
+</div></fieldset>
+<fieldset><legend>What skills could you contribute?</legend><div class="checks">
+<label><input type="checkbox" name="skill" value="Writing"> Writing and editing</label>
+<label><input type="checkbox" name="skill" value="Design"> Design and illustration</label>
+<label><input type="checkbox" name="skill" value="Technology"> Programming and technology</label>
+<label><input type="checkbox" name="skill" value="Research"> Research and analysis</label>
+<label><input type="checkbox" name="skill" value="Languages"> Translation and languages</label>
+<label><input type="checkbox" name="skill" value="Video"> Photography and video</label>
+<label><input type="checkbox" name="skill" value="Organisation"> Organisation and planning</label>
+<label><input type="checkbox" name="skill" value="Learning"> I am here to learn</label>
+</div></fieldset>
+<label for="learn">What would you like to learn or practise?</label><textarea id="learn" maxlength="400"></textarea>
+<label for="symbol">Choose a symbolic identity</label><select id="symbol"><option value="Lotus">Lotus — renewal and growth</option><option value="Amethyst">Amethyst — reflection and learning</option><option value="Sunstone">Sunstone — energy and initiative</option><option value="Moonflower">Moonflower — creativity and patience</option><option value="Aurora">Aurora — possibility and imagination</option><option value="Onyx">Onyx — resilience and steadiness</option></select>
+<label for="gender">Gender (optional; never used to assign your identity)</label><select id="gender"><option value="">Prefer not to say</option><option>Woman</option><option>Man</option><option>Non-binary</option><option>Self-describe privately with an authorised coordinator</option></select>
+<button class="btn primary" type="submit">Generate my preview</button>
+</form>
+<div id="identityResult" class="card" hidden aria-live="polite" style="margin-top:25px"><p class="kicker">Your symbolic preview</p><h2 id="resultName"></h2><p id="resultText" class="muted"></p><h3>Your possible contribution checklist</h3><div id="resultTasks"></div><p class="small">This is a personal reflection preview only, not a verified account, membership status or assigned organisational role.</p></div>
+</div></main>
+<script>
+document.getElementById('identityForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const symbol=document.getElementById('symbol').value;
+ const name=document.getElementById('displayName').value.trim()||'NOVERA contributor';
+ const skills=[...document.querySelectorAll('input[name="skill"]:checked')].map(x=>x.value);
+ const interests=[...document.querySelectorAll('input[name="interest"]:checked')].map(x=>x.value);
+ document.getElementById('resultName').textContent=symbol+' · '+name;
+ document.getElementById('resultText').textContent='Your selected interests: '+(interests.join(', ')||'Still exploring')+'. Your selected skills: '+(skills.join(', ')||'Curiosity and willingness to learn')+'.';
+ const tasks=skills.length?skills.map(s=>'Explore a safe, supervised way to contribute '+s.toLowerCase()+'.'):['Choose one topic to learn about','Explore a beginner-friendly contribution'];
+ const box=document.getElementById('resultTasks');box.replaceChildren();
+ tasks.forEach(t=>{const label=document.createElement('label');const input=document.createElement('input');input.type='checkbox';label.append(input,document.createTextNode(' '+t));box.append(label)});
+ document.getElementById('identityResult').hidden=false;
+ document.getElementById('identityResult').scrollIntoView({behavior:'smooth'});
+});
+</script>
+<footer><div class="container footer-row"><div><strong class="brand">NOVERA</strong><p>Justice · Autonomy · Nonviolence · Equality · Dignity · Opportunity · Equity</p></div>
+<div><a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a><p>© <span data-year></span> NOVERA</p></div></div>
+<p class="container small">NOVERA is an emerging movement in development. This website is informational and does not provide legal advice, emergency response, medical care or crisis support.</p></footer>
+<script src="script.js"></script></body></html>
