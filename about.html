@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About NOVERA</title>
+<style>
+:root {
+  --black: #080808;
+  --gold: #D6AD45;
+  --burgundy: #651D32;
+  --muted: #B8B2A8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--black);
+  color: #F5F0E6;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+header {
+  padding: 22px 8%;
+  border-bottom: 1px solid #29251D;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.logo {
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+nav a {
+  color: #F5F0E6;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 75px 24px;
+}
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.08;
+  margin: 18px 0;
+}
+h2 { color: var(--gold); margin-top: 55px; }
+p { color: var(--muted); max-width: 850px; }
+.gold { color: var(--gold); }
+.principles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin-top: 25px;
+}
+.principle {
+  border: 1px solid #393126;
+  border-top: 3px solid var(--gold);
+  padding: 22px;
+  background: #111;
+}
+.principle h3 { color: var(--gold); }
+.note {
+  border-left: 3px solid var(--burgundy);
+  padding: 18px 22px;
+  background: #151014;
+  margin-top: 35px;
+}
+footer {
+  border-top: 1px solid #29251D;
+  padding: 28px 8%;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { align-items: flex-start; }
+  nav a { margin: 0 12px 0 0; display: inline-block; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">NOVERA</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="work.html">Our Work</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <span class="eyebrow">Who We Are</span>
+  <h1>A new era of <span class="gold">justice, dignity and equality.</span></h1>
+
+  <p>
+    NOVERA is an emerging international movement being developed
+    around the belief that equality must extend beyond words.
+    It must be reflected in laws, institutions, opportunities,
+    education and everyday life.
+  </p>
+
+  <h2>Why NOVERA Exists</h2>
+  <p>
+    Across the world, people continue to face discrimination,
+    inequality, exploitation and injustice. Women and girls
+    experience particular barriers to safety, autonomy,
+    opportunity and equal treatment.
+  </p>
+  <p>
+    NOVERA aims to contribute to meaningful change through
+    education, research, legal accountability, collaboration
+    and public engagement. We want to help turn conversations
+    about equality into informed and measurable action.
+  </p>
+
+  <h2>Our Vision</h2>
+  <p>
+    A world in which women and girls can live with freedom,
+    dignity, safety and equal opportunity, and where every
+    person affected by injustice is treated with humanity
+    and respect.
+  </p>
+
+  <h2>Our Mission</h2>
+  <p>
+    To support progress towards equality by bringing together
+    people, knowledge, professional expertise and responsible
+    collaboration. We aim to work alongside established
+    organisations and affected communities rather than
+    speaking over them.
+  </p>
+
+  <h2>Our Seven Founding Principles</h2>
+  <div class="principles">
+    <div class="principle"><h3>01. Justice</h3><p>Fairness, accountability and equal protection under the law.</p></div>
+    <div class="principle"><h3>02. Autonomy</h3><p>The right to make decisions about one's own life.</p></div>
+    <div class="principle"><h3>03. Nonviolence</h3><p>Building a culture of respect, safety and peaceful action.</p></div>
+    <div class="principle"><h3>04. Equality</h3><p>Equal rights, treatment and opportunities.</p></div>
+    <div class="principle"><h3>05. Dignity</h3><p>Recognising the worth of every human being.</p></div>
+    <div class="principle"><h3>06. Opportunity</h3><p>Expanding access to education, participation and possibility.</p></div>
+    <div class="principle"><h3>07. Equity</h3><p>Recognising different barriers and working towards fair outcomes.</p></div>
+  </div>
+
+  <h2>Change Begins With Education</h2>
+  <p>
+    Prevention matters. We believe children should grow up
+    learning about consent, boundaries, mutual respect,
+    equality and nonviolence. These lessons belong to
+    everyone, regardless of gender.
+  </p>
+
+  <div class="note">
+    <strong class="gold">Where we stand</strong>
+    <p>
+      NOVERA is currently an emerging movement in development.
+      We are building its foundations, partnerships and
+      responsible structures before claiming to provide
+      professional or support services.
+    </p>
+  </div>
+</main>
+
+<footer>
+  NOVERA · Justice · Autonomy · Nonviolence · Equality ·
+  Dignity · Opportunity · Equity
+</footer>
+
+</body>
+</html>
