@@ -11,3 +11,16 @@
 @media(max-width:850px){.nav{min-height:74px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:74px;left:0;right:0;padding:22px 6%;background:#090909;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}.nav-links.open{display:flex}.hero{min-height:690px}.hero-content{padding:90px 0 75px}.hero h1{font-size:clamp(58px,11vw,92px)}.manifesto-grid,.voices-grid{grid-template-columns:1fr;gap:40px}.section-heading,.standards-heading{margin-left:0}.response-grid,.standards-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.container{width:88%}.hero{min-height:700px}.hero-content{padding:80px 0 65px}.hero-pretitle{margin-top:45px;font-size:9px;letter-spacing:2px}.hero h1{font-size:clamp(53px,14vw,72px);letter-spacing:-2px}.hero-copy{font-size:14px}.hero-foot{margin-top:75px;font-size:7px;letter-spacing:1px}.hero-mark{right:-18%;font-size:420px}.manifesto,.response-section,.voices-section,.principles-section,.closing{padding:82px 0}.manifesto-lead{font-size:19px}.manifesto h2,.section-heading h2,.standards-heading h2,.voices-section h2,.closing h2{font-size:43px}.dark-band{padding:70px 0}.band-inner h2{font-size:38px}.response-grid,.standards-grid{grid-template-columns:1fr}.response-card{min-height:220px}.standards-grid>div{min-height:145px}.standards-bottom,.footer-top{align-items:flex-start;flex-direction:column}.standards-bottom .text-action{white-space:normal}.footer-motto{text-align:left}.hero-actions{gap:19px}.button{padding:14px 15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+/* Charter-only public entry */
+.charter-nav{margin-left:auto}
+.charter-page{min-height:75vh;background:radial-gradient(ellipse at 85% 12%,rgba(112,36,59,.2),transparent 38%),#080808}
+.charter-heading{padding:76px 0 46px;border-bottom:1px solid rgba(217,179,79,.18)}
+.charter-heading h1{font:500 clamp(48px,7vw,82px)/1.08 "Playfair Display",Georgia,serif;letter-spacing:-1.5px;margin:22px 0 12px;color:var(--white)}
+.charter-heading h1 em{font-style:normal;color:var(--gold)}
+.charter-subtitle{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--silver)}
+.charter-actions{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:28px}
+.charter-document{padding:35px 0 75px}
+.charter-document iframe{display:block;width:100%;height: min(1050px, 125vh);min-height:720px;border:1px solid rgba(217,179,79,.25);background:#111}
+.charter-fallback{margin-top:14px;color:var(--muted);font-size:12px}
+.charter-fallback a{color:var(--gold);text-decoration:underline}
+@media(max-width:600px){.charter-heading{padding:55px 0 35px}.charter-document iframe{min-height:650px;height:80vh}.charter-actions{gap:18px}}
