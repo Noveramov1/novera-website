@@ -66,3 +66,12 @@
 .signup-panel .button{justify-content:space-between;opacity:.55;cursor:not-allowed;margin-top:12px}
 .form-footnote{font-size:10px;line-height:1.8;color:#89817c;margin-top:7px}
 @media(max-width:760px){.signup-layout{grid-template-columns:1fr;gap:35px}.signup-heading{padding:55px 0 42px}.signup-panel{padding:20px}.signup-form-section{padding:50px 0 70px}}
+
+/* Active, consent-based NOVERA registration form */
+.signup-panel .button:enabled{opacity:1;cursor:pointer}
+.signup-panel .button:disabled{opacity:.6;cursor:wait}
+.signup-panel .consent-label{display:flex;align-items:flex-start;gap:11px;line-height:1.7;margin:15px 0 5px}
+.signup-panel .consent-label input{width:16px;min-width:16px;height:16px;margin:2px 0 0;accent-color:#d9b34f}
+.signup-panel .consent-label span{font-size:11px;color:var(--silver)}
+#signup-status[data-state="success"]{color:#9bc9a6}
+#signup-status[data-state="error"]{color:#e39a9a}
