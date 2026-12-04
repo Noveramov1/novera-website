@@ -19,18 +19,22 @@
 <p>We're building a movement that needs many kinds of skill, thought and commitment. Register your interest in being part of the work.</p>
 </div></section>
 <section class="signup-form-section"><div class="container signup-layout">
-<div class="signup-aside"><p class="eyebrow burgundy">BE PART OF THE WORK</p><h2>What can you<br><em>bring to NOVERA?</em></h2><p>This is an interest form, not a promise of membership or a request for sensitive personal stories. Share only what is necessary for us to understand how you may want to contribute.</p><div class="signup-values"><span>RESEARCH</span><span>LAW &amp; POLICY</span><span>JOURNALISM</span><span>TECHNOLOGY</span><span>DESIGN &amp; MEDIA</span><span>COMMUNITY</span></div></div>
+<div class="signup-aside"><p class="eyebrow burgundy">BE PART OF THE WORK</p><h2>What can you<br><em>bring to NOVERA?</em></h2><p>Tell us why you want to support the movement and what you could contribute. Please do not include private details about traumatic experiences or other people's cases.</p><div class="signup-values"><span>RESEARCH</span><span>LAW &amp; POLICY</span><span>JOURNALISM</span><span>TECHNOLOGY</span><span>DESIGN &amp; MEDIA</span><span>COMMUNITY</span></div></div>
 <div class="signup-panel">
-<div class="form-preview-notice"><strong>REGISTRATION PREVIEW</strong><p>This form is not yet connected to a secure submission system. Do not enter real personal information until the connection and privacy process are completed.</p></div>
-<form>
-<label for="display-name">Name or preferred name</label><input id="display-name" name="display-name" type="text" placeholder="How should we address you?" autocomplete="off" disabled>
-<label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="off" disabled>
-<label for="interest">What makes you interested in NOVERA?</label><textarea id="interest" name="interest" rows="4" placeholder="Tell us what brings you to this movement..." disabled></textarea>
-<label for="skills">What skills, experience or ideas would you like to contribute?</label><textarea id="skills" name="skills" rows="4" placeholder="Research, writing, design, technology, law, organising..." disabled></textarea>
-<label for="area">Which area interests you most?</label><select id="area" name="area" disabled><option value="">Choose an area</option><option>Research and documentation</option><option>Legal and policy research</option><option>Journalism and communications</option><option>Technology and engineering</option><option>Design and creative media</option><option>Community organising and education</option><option>Other / still exploring</option></select>
-<button class="button button-gold" type="button" disabled>Sign-up is not open yet</button>
-<p class="form-footnote">We will only open submissions once secure data handling, privacy information and appropriate safeguarding arrangements are in place. No confession box or sensitive incident-reporting form is being collected here.</p>
+<div class="form-preview-notice"><strong>REGISTRATION FORM</strong><p>Your response will be sent to NOVERA's registration database. Only share information needed to express your interest. A designated adult administrator must manage access to submissions.</p></div>
+<form id="novera-signup-form">
+<label for="display-name">Name or preferred name</label><input id="display-name" name="display-name" type="text" placeholder="How should we address you?" maxlength="100" autocomplete="name" required>
+<label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" maxlength="254" autocomplete="email" required>
+<label for="interest">What makes you interested in NOVERA?</label><textarea id="interest" name="interest" rows="4" maxlength="2000" placeholder="Tell us what brings you to this movement..." required></textarea>
+<label for="skills">What skills, experience or ideas would you like to contribute?</label><textarea id="skills" name="skills" rows="4" maxlength="2000" placeholder="Research, writing, design, technology, law, organising..."></textarea>
+<label for="area">Which area interests you most?</label><select id="area" name="area"><option value="">Choose an area</option><option>Research and documentation</option><option>Legal and policy research</option><option>Journalism and communications</option><option>Technology and engineering</option><option>Design and creative media</option><option>Community organising and education</option><option>Other / still exploring</option></select>
+<label class="consent-label"><input id="privacy-consent" type="checkbox" required><span>I understand that the information above will be stored so NOVERA can review my interest in contributing. I have not included sensitive personal stories or details about another person.</span></label>
+<button class="button button-gold" id="signup-submit" type="submit">Submit registration <span>↗</span></button>
+<p id="signup-status" class="form-footnote" role="status" aria-live="polite"></p>
+<p class="form-footnote">This is an expression of interest, not confirmation of membership. Do not use this form to report abuse, request emergency help or submit confidential case information.</p>
 </form></div>
 </div></section></main>
 <footer class="site-footer"><div class="container"><div class="footer-top"><a class="footer-brand" href="charter.html">NOVERA<span>.</span></a><p class="footer-motto">JUSTICE · DIGNITY · EQUALITY<br>INDEPENDENCE · AUTONOMY · ACCOUNTABILITY</p></div><div class="footer-bottom"><span>© 2026 NOVERA · Movement in development</span><a href="charter.html">Founding Charter &amp; global statistics</a></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/signup.js"></script>
 </body></html>
