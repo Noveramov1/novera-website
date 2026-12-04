@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NOVERA member access.">
+<meta name="theme-color" content="#070707"><title>NOVERA — Member Access</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/member-auth.css">
+<script src="assets/js/jane-doe-logo.js" defer></script>
+</head>
+<body>
+<header class="site-header"><nav class="container nav" aria-label="Main navigation">
+<a class="brand-logo" href="index.html" aria-label="NOVERA home"><img data-jane-doe-logo alt="Official movement emblem"></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">MENU</button>
+<ul class="nav-links" id="primary-nav"><li><a href="about.html">About</a></li><li><a href="statistics.html">Statistics</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="signup.html">Join the movement</a></li><li><a href="member.html" aria-current="page">Member access</a></li></ul>
+</nav></header>
+<main class="member-page"><section class="member-shell container">
+<div class="member-intro"><p class="eyebrow"><span></span> NOVERA · PRIVATE MEMBER AREA</p><h1>Belong to the<br><em>work ahead.</em></h1><p>Sign in to your NOVERA account, or create one to begin the membership process. Membership access is being built in stages.</p><p class="member-note">Use an email address you can access. Never share your password with anyone, including people claiming to represent NOVERA.</p></div>
+<div class="member-panel">
+<div id="member-auth-forms">
+<div class="member-tabs" role="tablist" aria-label="Account options"><button type="button" class="member-tab active" id="show-login" aria-selected="true">SIGN IN</button><button type="button" class="member-tab" id="show-register" aria-selected="false">CREATE ACCOUNT</button></div>
+<form id="member-login-form">
+<h2>Welcome <em>back.</em></h2><label for="login-email">Email address</label><input id="login-email" type="email" autocomplete="email" required maxlength="254">
+<label for="login-password">Password</label><input id="login-password" type="password" autocomplete="current-password" required minlength="8">
+<button class="button button-gold member-submit" type="submit" id="login-submit">Sign in <span>↗</span></button>
+<button type="button" class="member-text-button" id="forgot-password">Forgot password?</button>
+</form>
+<form id="member-register-form" hidden>
+<h2>Create your <em>account.</em></h2><label for="register-name">Preferred name</label><input id="register-name" type="text" autocomplete="nickname" required maxlength="80">
+<label for="register-email">Email address</label><input id="register-email" type="email" autocomplete="email" required maxlength="254">
+<label for="register-password">Create a password</label><input id="register-password" type="password" autocomplete="new-password" required minlength="8" aria-describedby="password-hint"><small id="password-hint">At least 8 characters. Keep it private.</small>
+<label class="member-consent"><input id="member-consent" type="checkbox" required><span>I understand this creates an account, not automatic approval for membership or access to confidential case information.</span></label>
+<button class="button button-gold member-submit" type="submit" id="register-submit">Create account <span>↗</span></button>
+</form>
+<p id="member-auth-status" class="member-status" role="status" aria-live="polite"></p>
+</div>
+<div id="member-session" hidden><p class="eyebrow burgundy">ACCOUNT ACTIVE</p><h2>You're signed <em>in.</em></h2><p id="member-welcome"></p><p class="member-note">Your account is active. The private Ideas area is not yet connected to authenticated access, so it is not being presented as a working member forum yet.</p><a class="button button-gold" href="ideas.html">View Ideas page <span>↗</span></a><button type="button" class="member-text-button" id="sign-out">Sign out</button></div>
+</div>
+</section></main>
+<footer class="site-footer"><div class="container"><div class="footer-bottom"><span>© 2026 NOVERA · Movement in development</span><a href="about.html">About NOVERA</a></div></div></footer>
+<script src="assets/js/main.js" defer></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="assets/js/member-auth.js"></script>
+</body></html>
